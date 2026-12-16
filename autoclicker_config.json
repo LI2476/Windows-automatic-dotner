@@ -1,0 +1,32 @@
+{
+  "interval_ms": 1000.0,
+  "jitter_pct": 0,
+  "hold_ms": 0,
+  "max_clicks": 0,
+  "max_seconds": 0,
+  "button": "left",
+  "mode": "foreground",
+  "sync": false,
+  "move_first": true,
+  "to_root": false,
+  "restore_cursor": true,
+  "activate": true,
+  "order": "sequence",
+  "capture_minimize": true,
+  "points": [
+    {
+      "hwnd": 655490,
+      "root": 396160,
+      "x": 944,
+      "y": 1828,
+      "rx": 944,
+      "ry": 1898,
+      "sx": 3301,
+      "sy": 2011,
+      "title": "MuMu安卓设备-1",
+      "cls": "Qt5156QWindowIcon",
+      "exe": "D:\\MuMuPlayer\\nx_device\\15.0\\shell\\MuMuNxDevice.exe",
+      "pid": 9472
+    }
+  ]
+}
